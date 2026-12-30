@@ -14,9 +14,6 @@ public class Main {
         Vehicle[] vehicles = {car, motorcycle, truck};
 
         for (Vehicle vehicle : vehicles) {
-            if (vehicle == null) {
-                continue;
-            }
             vehicle.startEngine();
             vehicle.displayInfo();
             vehicle.stopEngine();
@@ -25,9 +22,7 @@ public class Main {
 
         System.out.println("--- Drivers ---");
         for (Vehicle vehicle : vehicles) {
-            if (vehicle != null) {
-                vehicle.displayDriver();
-            }
+            vehicle.displayDriver();
         }
     }
 }
